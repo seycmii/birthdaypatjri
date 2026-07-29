@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Special Gift 💙</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    overflow:hidden;
+}
+
+.loading-box{
+    text-align:center;
+    color:white;
+}
+
+.loading-box h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.loading-box h2{
+    font-size:34px;
+    margin-bottom:10px;
+}
+
+.loading-box p{
+    font-size:22px;
+}
+
+.loader{
+    width:280px;
+    height:10px;
+    background:rgba(255,255,255,.2);
+    border-radius:50px;
+    overflow:hidden;
+    margin:40px auto;
+}
+
+.bar{
+    width:0%;
+    height:100%;
+    background:white;
+    animation:load 3s linear forwards;
+}
+
+@keyframes load{
+
+from{
+width:0%;
+}
+
+to{
+width:100%;
+}
+}
+
+.heart{
+    font-size:70px;
+    animation:beat 1s infinite alternate;
+}
+
+@keyframes beat{
+
+from{
+transform:scale(1);
+}
+
+to{
+transform:scale(1.2);
+}
+
+}
+
+.loading{
+    margin-top:20px;
+    animation:blink 1s infinite;
+}
+
+@keyframes blink{
+
+50%{
+opacity:.4;
+}
+
+}
+/* ========================= */
+/* LOADING SCREEN */
+/* ========================= */
+
+#loader{
+
+position:fixed;
+
+inset:0;
+
+background:linear-gradient(135deg,#081c4b,#1d4ed8,#60a5fa);
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+z-index:99999;
+
+transition:1s;
+
+}
+
+.gift{
+
+font-size:90px;.gift{
+
+font-size:95px;
+
+animation:
+floatGift 3s ease-in-out infinite,
+rotateGift 6s linear infinite;
+
+filter:drop-shadow(0 0 20px white);
+
+}
+@keyframes floatGift{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-12px);
+
+}
+}
+@keyframes rotateGift{
+0%{
+rotate:-3deg;
+}
+50%{
+rotate:3deg;
+}
+100%{
+rotate:-3deg;
+}
+}
+
+animation:bounce 1s infinite alternate;
+
+}
+
+#loader h2{
+
+margin-top:20px;
+
+color:white;
+
+font-size:34px;
+
+letter-spacing:1px;
+
+}
+
+.loading-bar{
+
+margin-top:30px;
+
+width:320px;
+
+height:10px;
+
+background:rgba(255,255,255,.25);
+
+border-radius:30px;
+
+overflow:hidden;
+
+}
+
+.loading-fill{
+
+width:0;
+
+height:100%;
+
+background:white;
+
+animation:loading 3s linear forwards;
+
+}
+
+@keyframes loading{
+
+from{
+
+width:0;
+
+}
+
+to{
+
+width:100%;
+
+}
+
+}
+
+@keyframes bounce{
+
+from{
+
+transform:translateY(0);
+
+}
+
+to{
+
+transform:translateY(-12px);
+
+}
+}
+.loader-text{
+
+margin-top:25px;
+
+font-size:18px;
+
+opacity:.85;
+
+font-style:italic;
+
+animation:fadeText 2s infinite alternate;
+
+}
+
+.credit{
+
+margin-top:15px;
+
+font-size:15px;
+
+opacity:.65;
+
+letter-spacing:1px;
+
+}
+
+@keyframes fadeText{
+
+from{
+
+opacity:.4;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
+
+/* Flash Transition */
+
+.flash{
+
+position:fixed;
+
+inset:0;
+
+background:white;
+
+opacity:0;
+
+pointer-events:none;
+
+transition:.4s;
+
+z-index:999999;
+
+}
+.moon{
+
+position:fixed;
+top:50px;
+right:80px;
+
+width:120px;
+height:120px;
+
+border-radius:50%;
+
+background:#fff7c0;
+
+box-shadow:
+0 0 30px white,
+0 0 80px #fff7c0;
+
+}
+.stars{
+
+position:fixed;
+inset:0;
+
+background-image:
+radial-gradient(white 2px,transparent 2px),
+radial-gradient(white 1px,transparent 1px),
+radial-gradient(white 2px,transparent 2px);
+
+background-size:220px 220px;
+
+animation:twinkle 5s infinite;
+
+}
+
+@keyframes twinkle{
+
+0%,100%{
+
+opacity:.5;
+
+}
+
+50%{
+
+opacity:1;
+
+}
+
+}
+.shooting-star{
+
+position:fixed;
+
+top:80px;
+left:-120px;
+
+width:140px;
+height:2px;
+
+background:white;
+
+box-shadow:0 0 15px white;
+
+transform:rotate(-20deg);
+
+animation:shoot 9s linear infinite;
+
+}
+
+.shooting-star::before{
+
+content:"";
+
+position:absolute;
+
+right:0;
+
+width:8px;
+height:8px;
+
+background:white;
+
+border-radius:50%;
+
+}
+
+@keyframes shoot{
+
+0%{
+
+transform:translateX(0) translateY(0) rotate(-20deg);
+opacity:0;
+
+}
+
+10%{
+
+opacity:1;
+
+}
+
+70%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateX(1700px) translateY(450px) rotate(-20deg);
+opacity:0;
+
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="moon"></div>
+
+<div class="shooting-star"></div>
+
+<div id="loader">
+
+    <div class="gift">🎁</div>
+
+    <h1>Preparing Your Surprise...</h1>
+
+    <div class="loading-bar">
+        <div class="loading-fill"></div>
+    </div>
+
+    <p class="loader-text">
+        Every beautiful journey begins with a little surprise. 💙
+    </p>
+
+    <p class="credit">
+        Made with ❤️ by Acaa
+    </p>
+
+</div>
+
+<div class="flash" id="flash"></div>
+
+<script>
+
+setTimeout(function(){
+
+    document.getElementById("flash").style.opacity="1";
+
+    setTimeout(function(){
+
+        window.location.href="home.html";
+
+    },400);
+},3000);
+
+</script>
+<script src="transition.js"></script>
+</body>
+</html>

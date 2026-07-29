@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Surat Untuk Patjri 💙</title>
+
+<!-- Google Font untuk tulisan yang elegan & lembut -->
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow:auto;
+    position:relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px 20px;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #102a45, #1a365d, #0f172a);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Dekorasi latar belakang */
+body::before {
+    content: '';
+    position: fixed;
+    top: -10%;
+    right: -10%;
+    width: 300px;
+    height: 300px;
+    background: rgba(37, 99, 235, 0.25);
+    filter: blur(100px);
+    border-radius: 50%;
+    z-index: 0;
+}
+
+.container {
+    width: 750px;
+    max-width: 95%;
+    margin: auto;
+    z-index: 10;
+    position: relative;
+}
+
+.paper {
+    background: rgba(255, 255, 255, 0.96);
+    color: #2d3748;
+    padding: 50px 45px;
+    border-radius: 24px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.4) inset;
+    animation: showPaper 1s cubic-bezier(0.16, 1, 0.3, 1);
+    position: relative;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Efek garis halus aksen di atas kertas */
+.paper::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 10%;
+    right: 10%;
+    height: 4px;
+    background: linear-gradient(90deg, transparent, #2563eb, #60a5fa, transparent);
+    border-radius: 0 0 4px 4px;
+}
+
+.paper h1 {
+    color: #1e40af;
+    margin-bottom: 35px;
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.paper p {
+    text-align: left;
+    font-size: 1.1rem;
+    line-height: 1.95;
+    color: #334155;
+    font-weight: 400;
+}
+
+.nextBtn {
+    display: block;
+    margin: 45px auto 0;
+    padding: 14px 32px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ffffff;
+    background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
+    border: none;
+    border-radius: 50px;
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.35);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.nextBtn:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 12px 25px rgba(37, 99, 235, 0.5);
+    background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 100%);
+}
+
+.nextBtn:active {
+    transform: translateY(0);
+}
+
+@keyframes showPaper {
+    from {
+        opacity: 0;
+        transform: translateY(60px) scale(.94);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Penyesuaian layar HP */
+@media (max-width: 600px) {
+    .paper {
+        padding: 35px 25px;
+    }
+    .paper h1 {
+        font-size: 1.8rem;
+    }
+    .paper p {
+        font-size: 1rem;
+    }
+}
+/* ========================= */
+/* BACKGROUND PREMIUM */
+/* ========================= */
+/* Bulan */
+
+.moon{
+    position:fixed;
+    top:40px;
+    right:70px;
+    width:120px;
+    height:120px;
+    background:#fff8c4;
+    border-radius:50%;
+    box-shadow:
+        0 0 30px #fff8c4,
+        0 0 70px white;
+    z-index:-3;
+}
+/* Bintang */
+.stars{
+    position:fixed;
+    inset:0;
+    z-index:-4;
+    background-image:
+    radial-gradient(white 2px, transparent 2px),
+    radial-gradient(white 1.5px, transparent 1.5px),
+    radial-gradient(white 2px, transparent 2px);
+
+    background-size:220px 220px;
+    background-position:
+    0 0,
+    100px 120px,
+    60px 180px;
+
+    animation:twinkle 5s infinite;
+}
+
+@keyframes twinkle{
+
+0%,100%{
+opacity:.5;
+}
+
+50%{
+opacity:1;
+}
+
+}
+
+/* Awan */
+
+.cloud{
+
+position:fixed;
+
+width:180px;
+height:55px;
+
+background:rgba(255,255,255,.15);
+
+border-radius:50px;
+
+animation:cloudMove 35s linear infinite;
+
+z-index:-3;
+
+}
+
+.cloud::before{
+
+content:"";
+
+position:absolute;
+
+width:65px;
+height:65px;
+
+background:rgba(255,255,255,.15);
+
+border-radius:50%;
+
+top:-25px;
+left:20px;
+
+}
+
+.cloud::after{
+
+content:"";
+
+position:absolute;
+
+width:80px;
+height:80px;
+
+background:rgba(255,255,255,.15);
+
+border-radius:50%;
+
+top:-35px;
+right:20px;
+
+}
+
+.cloud1{
+
+top:90px;
+left:-250px;
+
+}
+
+.cloud2{
+
+top:220px;
+left:-420px;
+
+animation-delay:15s;
+
+}
+
+@keyframes cloudMove{
+
+0%{
+left:-300px;
+}
+
+100%{
+left:120%;
+}
+
+}
+#typingLetter::after{
+
+content:"|";
+
+animation:blink .8s infinite;
+
+}
+#typingLetter.done::after{
+    content:"";
+}
+
+@keyframes blink{
+
+50%{
+opacity:0;
+}
+
+}
+/* ========================= */
+/* OPENING LETTER */
+/* ========================= */
+
+#opening{
+
+position:fixed;
+
+inset:0;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+background:rgba(0,0,0,.45);
+
+backdrop-filter:blur(5px);
+
+color:white;
+
+z-index:9999;
+
+transition:1s;
+
+}
+
+.open-icon{
+
+font-size:90px;
+
+animation:openBeat 1s infinite alternate;
+
+}
+
+#opening h2{
+
+margin-top:20px;
+
+font-size:35px;
+
+text-shadow:0 0 20px white;
+
+}
+
+@keyframes openBeat{
+
+from{
+
+transform:scale(1);
+
+}
+
+to{
+
+transform:scale(1.15);
+
+}
+
+}
+/* ========================= */
+/* SHOOTING STAR */
+/* ========================= */
+
+.shooting-star{
+
+    position:fixed;
+
+    top:-100px;
+    left:-100px;
+
+    width:180px;
+    height:3px;
+
+    background:linear-gradient(to right,
+    white,
+    rgba(255,255,255,0));
+
+    transform:rotate(45deg);
+
+    animation:shootingStar 8s linear infinite;
+
+    z-index:-2;
+
+}
+
+@keyframes shootingStar{
+
+0%{
+
+    top:-100px;
+    left:-100px;
+    opacity:0;
+
+}
+
+5%{
+
+    opacity:1;
+
+}
+
+15%{
+
+    top:250px;
+    left:450px;
+    opacity:1;
+
+}
+
+20%{
+
+    opacity:0;
+
+}
+
+100%{
+
+    top:250px;
+    left:450px;
+    opacity:0;
+
+}
+
+}
+
+
+/* ========================= */
+/* SIGNATURE */
+/* ========================= */
+
+.signature{
+
+margin-top:45px;
+
+text-align:right;
+
+opacity:0;
+
+transform:translateY(20px);
+
+transition:1s;
+
+font-size:20px;
+
+color:#475569;
+
+font-style:italic;
+
+}
+
+.signature span{
+
+font-family:'Caveat',cursive;
+
+font-size:42px;
+
+color:#2563eb;
+
+}
+</style>
+
+</head>
+
+<body>
+    
+<div class="stars"></div>
+<div class="shooting-star"></div>
+<div class="shooting-star star1"></div>
+<div class="shooting-star star2"></div>
+<div class="shooting-star star3"></div>
+
+<div class="moon"></div>
+
+<div class="cloud cloud1"></div>
+
+<div class="cloud cloud2"></div>
+<div id="opening">
+    <div class="open-icon">📜</div>
+    <h2>Membuka Surat...</h2>
+</div>
+<div class="container">
+
+<div class="paper">
+
+<h1>💌 Untuk Patjri</h1>
+
+<p style="
+text-align:center;
+margin-top:-18px;
+margin-bottom:30px;
+opacity:.6;
+font-size:15px;">
+
+30 Juli 2026
+
+</p>
+
+<p id="typingLetter"></p>
+
+<div class="signature">
+    Dengan cinta,<br>
+    <span>Acaa 💙</span>
+</div>
+
+<button
+class="nextBtn"
+id="nextBtn"
+style="display:none;"
+onclick="window.location.href='gallery.html'">
+Lihat Kenangan Kita 📸
+</button>
+
+</div>
+
+</div>
+ <audio controls>
+    <source src="music/mylove.mp3" type="audio/mpeg">
+</audio>
+<script>
+
+const text = `Halo sayang...
+Selamat ulang tahun yang ke-20 yaa. 🎉
+Semoga di umur yang baru ini kamu selalu diberikan kesehatan, kebahagiaan, rezeki yang lancar, dan semua impianmu bisa tercapai.
+Terima kasih sudah menjadi seseorang yang selalu hadir di hidup aca.
+Terima kasih atas semua perhatian, kesabaran, dan semua kenangan indah yang sudah kita lewati bersama.
+aca berharap semoga kita bisa terus berjalan bersama dan membuat lebih banyak cerita indah.
+Semoga setelah membuka surat ini, kamu tahu kalau ada seseorang yang sangat menyayangimu.I Love You, always💙`;
+
+let i = 0;
+
+function typeLetter(){
+
+    const target = document.getElementById("typingLetter");
+
+    if(i < text.length){
+
+        if(text.charAt(i) === "\n"){
+            target.innerHTML += "<br>";
+        }else{
+            target.innerHTML += text.charAt(i);
+        }
+
+        i++;
+        setTimeout(typeLetter, 35);
+
+    }else{
+
+        target.classList.add("done");
+
+const sign = document.querySelector(".signature");
+
+sign.style.opacity = "1";
+sign.style.transform = "translateY(0)";
+
+setTimeout(function(){
+
+    document.getElementById("nextBtn").style.display = "block";
+
+},600);
+    }
+}
+
+window.onload = function(){
+
+    setTimeout(function(){
+
+        const opening = document.getElementById("opening");
+
+        opening.style.opacity = "0";
+
+        setTimeout(function(){
+
+            opening.style.display = "none";
+
+            typeLetter();
+
+        },1000);
+
+    },1500);
+
+}
+
+</script>
+<script src="transition.js"></script>
+</body>
+</html> 

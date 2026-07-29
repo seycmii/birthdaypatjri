@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Special Gift 💙</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    overflow:hidden;
+}
+
+.loading-box{
+    text-align:center;
+    color:white;
+}
+
+.loading-box h1{
+    font-size:65px;
+    margin-bottom:20px;
+    text-shadow:0 0 20px rgba(255,255,255,.8);
+}
+
+.loading-box h2{
+    font-size:38px;
+    margin-bottom:15px;
+}
+
+.loading-box p{
+    font-size:22px;
+    opacity:.9;
+}
+
+.loader{
+    width:260px;
+    height:10px;
+    background:rgba(255,255,255,.2);
+    border-radius:20px;
+    margin:40px auto;
+    overflow:hidden;
+}
+
+.bar{
+    width:0%;
+    height:100%;
+    background:white;
+    animation:load 3s linear forwards;
+}
+
+@keyframes load{
+
+from{
+width:0%;
+}
+
+to{
+width:100%;
+}
+
+}
+
+.heart{
+    font-size:70px;
+    animation:beat 1s infinite alternate;
+}
+
+@keyframes beat{
+
+from{
+transform:scale(1);
+}
+
+to{
+transform:scale(1.2);
+}
+
+}
+
+.fade{
+    animation:fade 3s linear infinite;
+}
+
+@keyframes fade{
+
+0%{
+opacity:.5;
+}
+
+50%{
+opacity:1;
+}
+
+100%{
+opacity:.5;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="loading-box">
+
+<div class="heart">
+💙
+</div>
+
+<h1>A Special Gift</h1>
+
+<h2>For Patjri</h2>
+
+<p>Made with ❤️ by Acaa</p>
+
+<div class="loader">
+<div class="bar"></div>
+</div>
+
+<p class="fade">
+Loading...
+</p>
+
+</div>
+
+<script>
+
+setTimeout(function(){
+
+window.location.href="index.html";
+
+},3000);
+
+</script>
+
+</body>
+
+</html>

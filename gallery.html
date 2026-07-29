@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kenangan Kita 💙</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+    overflow-y:auto;
+}
+
+.gallery{
+    width:900px;
+    max-width:95%;
+    margin:30px auto;
+    padding:40px;
+    text-align:center;
+    color:white;
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+}
+.gallery{
+position:relative;
+}
+.gallery::before{
+content:"";
+position:absolute;
+width:420px;
+height:420px;
+background:#60a5fa33;
+filter:blur(100px);
+border-radius:50%;
+left:50%;
+top:35%;
+transform:translate(-50%,-50%);
+z-index:-1;
+}
+
+.gallery h1{
+    margin-bottom:25px;
+}
+
+.subtitle{
+
+margin-top:-8px;
+
+margin-bottom:30px;
+
+font-size:18px;
+
+opacity:.8;
+
+font-style:italic;
+
+}
+
+.gallery img{
+
+width:450px;
+
+height:550px;
+
+object-fit:cover;
+
+background:white;
+
+padding:12px 12px 55px;
+
+border-radius:12px;
+
+box-shadow:
+0 18px 40px rgba(0,0,0,.35);
+
+transition:.5s;
+
+transform:rotate(-2deg);
+
+}
+
+.gallery img:hover{
+
+transform:
+scale(1.05)
+rotate(0deg);
+
+box-shadow:
+0 30px 60px rgba(0,0,0,.45);
+
+}
+
+#caption{
+margin-top:30px;
+font-size:21px;
+line-height:1.8;
+font-style:italic;
+color:#f8fbff;
+text-shadow:0 0 8px rgba(255,255,255,.2);
+}
+
+#number{
+    margin-top:10px;
+    font-size:20px;
+    opacity:.8;
+}
+
+.btnArea{
+    margin-top:25px;
+}
+
+.btnArea button{
+    margin:10px;
+}
+
+#slide{
+    animation:fade .8s;
+}
+
+#preview{
+
+position:fixed;
+
+inset:0;
+
+background:rgba(0,0,0,.85);
+
+display:none;
+
+justify-content:center;
+
+align-items:center;
+
+z-index:9999;
+
+}
+
+#preview img{
+
+max-width:90%;
+
+max-height:90%;
+
+border-radius:18px;
+
+box-shadow:0 0 40px white;
+
+cursor:pointer;
+
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:scale(.95);
+}
+
+to{
+opacity:1;
+transform:scale(1);
+}
+
+}
+
+.btnArea button{
+
+padding:15px 30px;
+
+border:none;
+
+border-radius:40px;
+
+background:linear-gradient(135deg,#3b82f6,#60a5fa);
+
+color:white;
+
+font-size:17px;
+
+cursor:pointer;
+
+transition:.3s;
+
+box-shadow:0 10px 25px rgba(59,130,246,.35);
+
+}
+
+.btnArea button:hover{
+
+transform:translateY(-3px);
+
+box-shadow:0 15px 35px rgba(59,130,246,.5);
+
+}
+
+</style>
+
+</head>
+
+<body>
+<div id="preview" onclick="closePreview()">
+    <img id="previewImg">
+</div>
+<div class="gallery">
+
+<h1>📸 Our Beautiful Memories</h1>
+
+<p class="subtitle">
+Every picture tells a story, and every story reminds me of you. 💙
+</p>
+
+<img id="slide" src="images/foto1.jpeg">
+
+<p id="caption"></p>
+
+<h3 id="number"></h3>
+
+<p style="
+margin-top:25px;
+font-size:17px;
+opacity:.8;
+font-style:italic;">
+
+Terima kasih sudah mengisi begitu banyak kenangan indah di hidupku. 💙
+
+</p>
+
+<div class="btnArea">
+
+<button onclick="prevPhoto()">⬅ Sebelumnya</button>
+
+<button onclick="nextPhoto()">Berikutnya ➡</button>
+
+</div>
+
+</div>
+ <audio controls>
+    <source src="music/mylove.mp3" type="audio/mpeg">
+</audio>
+<script>
+
+const gallery=[
+
+{
+image:"images/foto1.jpeg",
+caption:"Makasi ya sayangg, satu foto ini buat Acaa selalu teringat gimana kamu masih nyempatin buat ngabarin Acaa saat kamu sibuk💙"
+},
+
+{
+image:"images/foto2.jpeg",
+caption:"Foto pertama kita sayang. Yang benar-benar seperti lagu Sal Priadi, foto kita blur tapi kenangannya tetap jelas❤️"
+},
+
+{
+image:"images/foto3.jpeg",
+caption:"Foto pertama kita lagi setelah lamanya menjalani LDR. Rasanya senang akhirnya bisa ketemu lagi."
+},
+
+{
+image:"images/foto4.jpeg",
+caption:"Foto ini mewakili hari-hari indah yang kita lalui selama satu bulan kemarin. Kangen kamu terus💙"
+},
+
+{
+image:"images/foto5.jpeg",
+caption:"Satu foto semua perasaan❤️"
+}
+
+];
+
+let index=0;
+
+function showPhoto(){
+
+const img=document.getElementById("slide");
+
+img.style.animation="none";
+img.offsetHeight;
+img.style.animation="fade .8s";
+
+img.src=gallery[index].image;
+
+document.getElementById("caption").innerHTML=gallery[index].caption;
+
+document.getElementById("number").innerHTML=(index+1)+" / "+gallery.length;
+
+}
+
+function nextPhoto(){
+
+if(index<gallery.length-1){
+
+index++;
+
+showPhoto();
+
+}else{
+
+window.location.href="birthday.html";
+
+}
+
+}
+
+function prevPhoto(){
+
+if(index>0){
+
+index--;
+
+}
+}
+document.getElementById("slide").onclick=function(){
+
+document.getElementById("preview").style.display="flex";
+
+document.getElementById("previewImg").src=this.src;
+
+}
+
+function closePreview(){
+
+document.getElementById("preview").style.display="none";
+
+}
+showPhoto();
+
+</script>
+<script src="transition.js"></script>
+</body>
+</html>

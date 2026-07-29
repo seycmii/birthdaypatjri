@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Sayang</title>
+
+    <!-- Google Font untuk tampilan teks yang lebih elegan & rapi -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- File CSS Utama Kamu -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+.stars{
+
+position:fixed;
+inset:0;
+background-image:
+radial-gradient(white 2px,transparent 2px),
+radial-gradient(white 1px,transparent 1px);
+background-size:220px 220px;
+animation:twinkle 5s infinite;
+z-index:-5;
+}
+
+@keyframes twinkle{
+0%,100%{
+opacity:.5;
+}
+50%{
+opacity:1;
+}
+}
+
+.moon{
+position:fixed;
+top:40px;
+right:60px;
+width:120px;
+height:120px;
+background:#fff8c4;
+border-radius:50%;
+box-shadow:
+0 0 30px white,
+0 0 80px #fff8c4;
+z-index:-4;
+}
+
+.shooting-star{
+position:fixed;
+top:90px;
+left:-150px;
+width:150px;
+height:2px;
+background:white;
+box-shadow:0 0 15px white;
+transform:rotate(-20deg);
+animation:shoot 8s linear infinite;
+z-index:-3;
+}
+
+.shooting-star::before{
+content:"";
+position:absolute;
+right:0;
+width:8px;
+height:8px;
+background:white;
+border-radius:50%;
+}
+
+@keyframes shoot{
+0%{
+transform:translateX(0) translateY(0) rotate(-20deg);
+opacity:0;
+}
+10%{
+opacity:1;
+}
+100%{
+transform:translateX(1700px) translateY(500px) rotate(-20deg);
+opacity:0;
+}
+}
+/* ========================= */
+/* GLASS CARD PREMIUM */
+/* ========================= */
+
+body{
+
+margin:0;
+
+min-height:100vh;
+
+padding:40px 20px;
+
+font-family:'Poppins',sans-serif;
+
+background:linear-gradient(135deg,#081c4b,#1d4ed8,#60a5fa);
+
+overflow-y:auto;
+
+overflow-x:hidden;
+
+position:relative;
+
+}
+
+.container{
+
+width:760px;
+
+max-width:90%;
+
+margin:0 auto;
+
+padding:50px;
+
+background:rgba(255,255,255,.12);
+
+backdrop-filter:blur(18px);
+
+border-radius:30px;
+
+border:1px solid rgba(255,255,255,.2);
+
+box-shadow:
+0 20px 60px rgba(0,0,0,.35),
+0 0 40px rgba(96,165,250,.3);
+
+text-align:center;
+
+animation:showCard 1.2s;
+
+}
+@keyframes showCard{
+from{
+opacity:0;
+transform:translateY(40px) scale(.95);
+}
+to{
+opacity:1;
+transform:translateY(0) scale(1);
+}
+}
+h1{
+font-size:52px;
+font-weight:300;
+color:white;
+margin-bottom:5px;
+}
+
+h2{
+font-size:55px;
+color:#bfe7ff;
+margin-bottom:30px;
+text-shadow:0 0 20px rgba(191,231,255,.7);
+}
+.quote{
+margin-top:18px;
+font-size:17px;
+font-style:italic;
+opacity:.8;
+color:white;
+}
+</style>
+
+<body>
+<div class="stars"></div>
+
+<div class="moon"></div>
+
+<div class="shooting-star"></div>
+    <!-- Lingkaran Hati / Hiasan Melayang di Background (Opsional/Dekorasi) -->
+    <div class="background-decor">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <!-- Konten Utama (Struktur Asli Kamu Tetap Terjaga) -->
+    <div class="container">
+
+       <h1>Halo,</h1>
+
+<h2>Patjri 👋</h2>
+
+        <!-- Tempat Teks Efek Mengetik dari script.js -->
+        <p id="typingText"></p>
+        <p class="quote">
+"A little surprise made with love. 💙"
+</p>
+
+        <!-- Tombol Utama (ID dan style awal tetap sama agar dikontrol JS) -->
+        <button id="startBtn" style="display:none;">
+            Mulai Perjalanan 💙
+        </button>
+
+    </div>
+ <!-- File JavaScript Utama Kamu -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
